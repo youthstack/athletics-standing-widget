@@ -1,0 +1,108 @@
+.basketball-standings {
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+
+.basketball-standings .league-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.basketball-standings .league-button {
+    flex: 1 1 100px;
+    padding: 12px 10px;
+    background-color: #e8f3ff;
+    color: #0067B1;
+    border: 2px solid #7BBDF8;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.basketball-standings .league-button:hover {
+    background-color: #cce6ff;
+}
+
+.basketball-standings .league-button.active {
+    background-color: #0072CE;
+    color: white;
+    border-color: #0072CE;
+}
+
+.basketball-standings table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: left;
+}
+
+.basketball-standings th,
+.basketball-standings td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.basketball-standings th {
+    background-color: #7BBDF8;
+    color: white;
+}
+
+.basketball-standings .notice-row {
+    background-color: #f0f0f0;
+    text-align: center;
+    font-weight: bold;
+    color: #666;
+}
+
+.basketball-standings .standings-row:nth-child(even) {
+    background-color: #f7f9fc;
+}
+
+.basketball-standings .standings-row:hover {
+    background-color: #e8f3ff;
+}
+
+.basketball-standings .league-title {
+    color: #0067B1;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.basketball-standings .status {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.basketball-standings .conference-title {
+    color: #0067B1;
+    font-size: 19px;
+    margin: 20px 0 0;
+}
+
+@media (max-width: 600px) {
+    .basketball-standings table {
+        font-size: 14px;
+    }
+
+    .basketball-standings th,
+    .basketball-standings td {
+        padding: 8px 5px;
+    }
+
+    .basketball-standings .league-button {
+        font-size: 14px;
+        padding: 10px 5px;
+    }
+
+    .basketball-standings .league-title {
+        font-size: 19px;
+    }
+}
